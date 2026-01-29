@@ -48,7 +48,6 @@ public class Hc5PrematureEndOfChunkDemo implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        l.info("Hello World from Hc5DemoApplication");
         getNyugtaRossz(); // ConnectionClosedException: Premature end of chunk coded message body: closing chunk expected
         //getNyugtaJo();
     }
